@@ -7,7 +7,7 @@ Les techniques à reconnaître sont dans [PATTERNS.md](PATTERNS.md).
 
 | # | Problem | Difficulty | Date | Status | Time (min) | Pattern | Complexity |
 |---|---|---|---|---|---|---|---|
-| 242 | Valid Anagram | Easy | 2026-12-17 |  |  |  |  |
+| 242 | Valid Anagram | Easy | 2026-12-17 | solo | 10 | Hashmap count | O(n) |
 
 ## Les colonnes
 
